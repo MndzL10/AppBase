@@ -4,34 +4,35 @@ export default function App() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
-        {/* Encabezado con el nombre de la institución */}
-        <Text style={styles.institutionName}>Universidad Tecnológica</Text>
         
-        {/* Mensaje de bienvenida */}
-        <Text style={styles.welcomeMessage}>¡Bienvenido al Portal del Estudiante!</Text>
-        <Text style={styles.subtitle}>Selecciona una opción para continuar</Text>
+        {/* Título de la pantalla */}
+        <Text style={styles.screenTitle}>Mi Agenda</Text>
+        
+        {/* Tu nombre (cámbialo por el tuyo real) */}
+        <Text style={styles.userName}>Lionel MndzL10</Text>
+        <View style={styles.divider} />
 
-        {/* Botones con la paleta de Instagram */}
+        {/* Botones de la agenda */}
         <View style={styles.buttonContainer}>
           <TouchableOpacity 
             style={[styles.button, styles.buttonPrimary]} 
-            onPress={() => Alert.alert('Oferta Académica', 'Explora nuestras carreras y programas disponibles.')}
+            onPress={() => Alert.alert('Clases', 'Tienes 3 clases programadas para hoy.')}
           >
-            <Text style={styles.buttonText}>Oferta Académica</Text>
+            <Text style={styles.buttonText}>Clases</Text>
           </TouchableOpacity>
 
           <TouchableOpacity 
             style={[styles.button, styles.buttonSecondary]} 
-            onPress={() => Alert.alert('Horarios', 'Consulta los horarios de clases y exámenes del semestre.')}
+            onPress={() => Alert.alert('Actividades', 'Recuerda entregar el proyecto de React Native.')}
           >
-            <Text style={styles.buttonText}>Horarios</Text>
+            <Text style={styles.buttonText}>Actividades</Text>
           </TouchableOpacity>
 
           <TouchableOpacity 
             style={[styles.button, styles.buttonTertiary]} 
-            onPress={() => Alert.alert('Contacto', 'Comunícate con nosotros: info@universidad.edu')}
+            onPress={() => Alert.alert('Recordatorios', 'Reunión de equipo a las 15:00 hrs.')}
           >
-            <Text style={styles.buttonText}>Contacto</Text>
+            <Text style={styles.buttonText}>Recordatorios</Text>
           </TouchableOpacity>
         </View>
       </View>
@@ -42,7 +43,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FAFAFA', // Fondo gris muy claro estilo IG
+    backgroundColor: '#FAFAFA',
   },
   content: {
     flex: 1,
@@ -50,30 +51,27 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     padding: 20,
   },
-  institutionName: {
-    fontSize: 28,
+  screenTitle: {
+    fontSize: 32,
     fontWeight: 'bold',
-    // Color morado característico de Instagram
-    color: '#833AB4', 
-    marginBottom: 10,
-    textAlign: 'center',
+    color: '#833AB4', // Morado IG
+    marginBottom: 5,
   },
-  welcomeMessage: {
+  userName: {
     fontSize: 18,
     fontWeight: '600',
-    color: '#262626', // Texto oscuro de IG
-    marginBottom: 5,
-    textAlign: 'center',
+    color: '#262626',
+    marginBottom: 15,
   },
-  subtitle: {
-    fontSize: 14,
-    color: '#8E8E8E', // Gris secundario de IG
-    marginBottom: 40,
-    textAlign: 'center',
+  divider: {
+    width: '80%',
+    height: 1,
+    backgroundColor: '#DBDBDB',
+    marginBottom: 30,
   },
   buttonContainer: {
     width: '100%',
-    gap: 15, // Espacio entre botones
+    gap: 15,
   },
   button: {
     paddingVertical: 15,
@@ -84,16 +82,16 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
     shadowRadius: 4,
-    elevation: 3, // Sombra para Android
+    elevation: 3,
   },
   buttonPrimary: {
-    backgroundColor: '#E1306C', // Rosa/Magenta de Instagram
+    backgroundColor: '#E1306C', // Rosa/Magenta IG
   },
   buttonSecondary: {
-    backgroundColor: '#F56040', // Naranja de Instagram
+    backgroundColor: '#F56040', // Naranja IG
   },
   buttonTertiary: {
-    backgroundColor: '#405DE6', // Azul de Instagram
+    backgroundColor: '#405DE6', // Azul IG
   },
   buttonText: {
     color: '#FFFFFF',
