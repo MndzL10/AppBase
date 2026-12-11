@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+<<<<<<< HEAD
     "@expo/metro-runtime": "~58.0.19",
     "expo": "~58.1.2",
     "expo-status-bar": "~58.0.6",
@@ -10,6 +11,12 @@
     "react-dom": "19.3.0",
     "react-native": "0.88.2",
     "react-native-web": "^0.21.4"
+=======
+    "expo": "~58.1.2",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+>>>>>>> f69e8290315b838a2e22586cf6883c48ed0bb0d7
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
